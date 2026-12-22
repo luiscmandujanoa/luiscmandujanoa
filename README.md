@@ -10,17 +10,24 @@ I'm Luis, a data analyst from Peru 🇵🇪. I turn sales, marketing and Excel d
 
 #### Featured projects
 
-**[E-commerce sales analysis](https://github.com/luiscmandujanoa/olist-sales-analysis)** · SQL Server, Python, Power BI
-
-I analyzed 97,905 orders from a public dataset of Olist, an online marketplace in Brazil. Only 6.7% of reviewed orders arrived late, but they received 37% of the 1-star reviews. My first recommendation: fix delivery.
-
-<a href="https://github.com/luiscmandujanoa/olist-sales-analysis"><img src="assets/olist-cover.png" width="640" alt="Summary of the Olist analysis: revenue by month and review score by delivery delay"/></a>
-
-**[Excel report automation](https://github.com/luiscmandujanoa/excel-report-automation)** · Python, Excel
-
-I built a script that turns six messy monthly Excel files into one clean report with totals and charts. It read 1,335 rows, removed 29 repeated rows and listed 10 for a person to review. The data is fictional.
-
-<a href="https://github.com/luiscmandujanoa/excel-report-automation"><img src="assets/excel-cover.png" width="640" alt="Before and after: messy monthly Excel files and the final report with sales by month"/></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/luiscmandujanoa/olist-sales-analysis"><img src="assets/olist-cover.png" width="100%" alt="Summary of the Olist analysis: revenue by month and review score by delivery delay"/></a>
+<br/><br/>
+<b><a href="https://github.com/luiscmandujanoa/olist-sales-analysis">E-commerce sales analysis</a></b><br/>
+<sub>SQL Server, Python, Power BI</sub><br/><br/>
+Only 6.7% of reviewed orders arrived late, but they received 37% of the 1-star reviews. First recommendation: fix delivery.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/luiscmandujanoa/excel-report-automation"><img src="assets/excel-cover.png" width="100%" alt="Before and after: messy monthly Excel files and the final report with sales by month"/></a>
+<br/><br/>
+<b><a href="https://github.com/luiscmandujanoa/excel-report-automation">Excel report automation</a></b><br/>
+<sub>Python, Excel</sub><br/><br/>
+One command turns six messy monthly files into one clean report with totals and charts. The data is fictional.
+</td>
+</tr>
+</table>
 
 #### Tools
 
