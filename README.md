@@ -12,19 +12,34 @@ I'm Luis, a data analyst from Peru 🇵🇪. I turn sales, marketing and Excel d
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="48%">
 <a href="https://github.com/luiscmandujanoa/olist-sales-analysis"><img src="assets/olist-cover.png" width="100%" alt="Summary of the Olist analysis: revenue by month and review score by delivery delay"/></a>
-<br/><br/>
+</td>
+<td width="52%">
 <b><a href="https://github.com/luiscmandujanoa/olist-sales-analysis">E-commerce sales analysis</a></b><br/>
 <sub>SQL Server, Python, Power BI</sub><br/><br/>
 Only 6.7% of reviewed orders arrived late, but they received 37% of the 1-star reviews. First recommendation: fix delivery.
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="48%">
 <a href="https://github.com/luiscmandujanoa/excel-report-automation"><img src="assets/excel-cover.png" width="100%" alt="Before and after: messy monthly Excel files and the final report with sales by month"/></a>
-<br/><br/>
+</td>
+<td width="52%">
 <b><a href="https://github.com/luiscmandujanoa/excel-report-automation">Excel report automation</a></b><br/>
 <sub>Python, Excel</sub><br/><br/>
 One command turns six messy monthly files into one clean report with totals and charts. The data is fictional.
+</td>
+</tr>
+<tr>
+<td width="48%">
+<a href="https://github.com/luiscmandujanoa/marketing-dashboard"><img src="assets/marketing-cover.png" width="100%" alt="Marketing dashboard with spend, revenue and ROAS by week, channel and campaign"/></a>
+</td>
+<td width="52%">
+<b><a href="https://github.com/luiscmandujanoa/marketing-dashboard">Marketing dashboard</a></b><br/>
+<sub>Data Studio, Google Sheets</sub><br/><br/>
+One page shows which ad campaigns bring sales and which are under the target. The data is fictional.<br/><br/>
+<a href="https://datastudio.google.com/reporting/c9d97707-f4ef-4ac5-a624-d7760d2221e2">Open the live dashboard</a>
 </td>
 </tr>
 </table>
